@@ -323,7 +323,9 @@ REINDEX INDEX idx_qa_pairs_embedding;
 
 ## 開発情報
 
-詳細な技術仕様については [CLAUDE.md](CLAUDE.md) を参照してください。
+- 詳細な技術仕様: [CLAUDE.md](CLAUDE.md)
+- グラフアーキテクチャ図: [docs/GRAPH_ARCHITECTURE.md](docs/GRAPH_ARCHITECTURE.md)
+- 計画とリフレクションロジック: [docs/PLANNING_AND_REFLECTION_LOGIC.md](docs/PLANNING_AND_REFLECTION_LOGIC.md)
 
 ## ライセンス
 
