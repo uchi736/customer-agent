@@ -1,0 +1,38 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(touch:*)",
+      "Bash(python:*)",
+      "Bash(dir:*)",
+      "Bash(.venvScriptsactivate)",
+      "Bash(pip install:*)",
+      "Bash(call .venvScriptsactivate.bat)",
+      "Bash(.venv\\Scripts\\python.exe -m pip install:*)",
+      "Bash(.venv\\Scripts\\python.exe -m pip install:*)",
+      "Bash(.venv\\Scripts\\python.exe -m pip install:*)",
+      "Bash(.venv\\Scripts\\python.exe main.py:*)",
+      "Bash(del check_azure_deployment.py check_data.py fix_encoding.py list_azure_models.py quick_test.py reset_db.py test_*.py)",
+      "Bash(rm:*)",
+      "Bash(grep:*)",
+      "Bash(chcp:*)",
+      "Bash(pip show:*)",
+      "Bash(pip uninstall:*)",
+      "Bash(mkdir:*)",
+      "mcp__sequential-thinking__sequentialthinking",
+      "Bash(find:*)",
+      "Bash(pip freeze)",
+      "Bash(set LLM_PROVIDER=azure)",
+      "Bash(set AZURE_OPENAI_ENDPOINT=https://test.openai.azure.com/)",
+      "Bash(set AZURE_OPENAI_API_KEY=test-key)",
+      "Bash(mv:*)",
+      "Bash(true)",
+      "Bash(git add:*)"
+    ],
+    "deny": []
+  },
+  "enabledMcpjsonServers": [
+    "context7",
+    "sequential-thinking",
+    "serena"
+  ]
+}
