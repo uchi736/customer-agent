@@ -26,7 +26,8 @@
       "Bash(set AZURE_OPENAI_API_KEY=test-key)",
       "Bash(mv:*)",
       "Bash(true)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(tree:*)"
     ],
     "deny": []
   },
